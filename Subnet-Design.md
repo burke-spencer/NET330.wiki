@@ -11,7 +11,9 @@
 VLANS
 
 config mod : conf t
+
 vlan *number*
+
 Assign name name *name of vlan*
 
 
