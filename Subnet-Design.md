@@ -10,9 +10,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 VLANS
 
-config mod : conf t
+enter config mode : conf t
 
-vlan *number*
+set vlan *number*
 
 Assign name name *name of vlan*
 
